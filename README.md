@@ -1,4 +1,4 @@
-# 📊 Free Fire UID Info API
+Squad 3 # 📊 Free Fire UID Info API
 
 ## 📝 Description
 
@@ -175,3 +175,4 @@ Retrieves information related to a Free Fire account using its UID.
 }
  
  
+
